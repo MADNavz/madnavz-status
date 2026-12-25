@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#12171c" />
+    <title>M.A.D. Nav'z status</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <div class="brand">
+          <p class="eyebrow" data-i18n="eyebrow">Public status</p>
+          <h1>M.A.D. Nav'z</h1>
+          <p class="lede" data-i18n="lede">
+            This page shows whether the public sites are answering.
+          </p>
+        </div>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">
+            English
+          </button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">
+            Español
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="overall-heading">
+          <div class="hero-copy">
+            <h2 id="overall-heading" class="visually-hidden" data-i18n="overallHeading">
+              Current status
+            </h2>
+            <p id="overall-badge" class="badge" data-state="unknown">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span id="overall-label" data-i18n="loading">Loading the latest check…</span>
+            </p>
+            <p id="overall-detail" class="hero-detail"></p>
+          </div>
+          <dl class="times">
+            <div>
+              <dt data-i18n="lastChecked">Last checked</dt>
+              <dd id="checked-local">—</dd>
+            </div>
+            <div>
+              <dt data-i18n="easternTime">Eastern Time</dt>
+              <dd id="checked-eastern">—</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="panel" aria-labelledby="endpoints-heading">
+          <div class="panel-head">
+            <h2 id="endpoints-heading" data-i18n="endpointsHeading">Sites</h2>
+            <p id="uptime-summary" class="muted"></p>
+          </div>
+          <div id="endpoint-list" class="endpoint-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="history-heading">
+          <div class="panel-head">
+            <h2 id="history-heading" data-i18n="historyHeading">Recent checks</h2>
+            <p class="muted" data-i18n="historyHint">
+              Each bar is one recorded check, oldest on the left.
+            </p>
+          </div>
+          <div
+            id="history-strip"
+            class="history-strip"
+            role="img"
+            aria-label="Recent check history"
+          ></div>
+          <p id="history-empty" class="muted" hidden data-i18n="historyEmpty">
+            No checks have been recorded yet.
+          </p>
+          <ul class="legend">
+            <li><span class="swatch ok"></span><span data-i18n="legendOk">Responding</span></li>
+            <li><span class="swatch degraded"></span><span data-i18n="legendDegraded">Slow or partial</span></li>
+            <li><span class="swatch outage"></span><span data-i18n="legendOutage">Not responding</span></li>
+          </ul>
+        </section>
+
+        <section class="note">
+          <p data-i18n="note">
+            Checks run from GitHub Actions roughly every 10 minutes. This page is
+            hosted separately from the live sites, so it can stay up even when
+            madnavz.com is down. Uptime is calculated only from checks that were
+            actually recorded.
+          </p>
+          <p>
+            <a href="https://madnavz.com/" rel="noopener noreferrer">madnavz.com</a>
+          </p>
+        </section>
+      </main>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

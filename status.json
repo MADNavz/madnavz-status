@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-25T01:19:20.096Z",
+  "checkedAt": "2026-12-25T01:19:20.096Z",
+  "overall": "ok",
+  "userAgent": "MADNavz-Status-Monitor/1.0",
+  "timeoutMs": 15000,
+  "degradedLatencyMs": 3000,
+  "endpoints": [
+    {
+      "id": "main",
+      "url": "https://madnavz.com/",
+      "name": {
+        "en": "Main site",
+        "es": "Sitio principal"
+      },
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 125,
+      "ok": true,
+      "error": null,
+      "checkedAt": "2026-12-25T01:19:19.757Z"
+    },
+    {
+      "id": "method",
+      "url": "https://method.madnavz.com/",
+      "name": {
+        "en": "Nav'z Method Engine",
+        "es": "Motor de métodos Nav'z"
+      },
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 82,
+      "ok": true,
+      "error": null,
+      "checkedAt": "2026-12-25T01:19:19.883Z"
+    },
+    {
+      "id": "offgrid",
+      "url": "https://off-grid.madnavz.com/",
+      "name": {
+        "en": "Off-Grid Nav'z",
+        "es": "Off-Grid Nav'z"
+      },
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 68,
+      "ok": true,
+      "error": null,
+      "checkedAt": "2026-12-25T01:19:19.965Z"
+    },
+    {
+      "id": "novel",
+      "url": "https://edgesofdistortion.madnavz.com/",
+      "name": {
+        "en": "Edges of Distortion",
+        "es": "Edges of Distortion"
+      },
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 63,
+      "ok": true,
+      "error": null,
+      "checkedAt": "2026-12-25T01:19:20.032Z"
+    }
+  ],
+  "uptime": {
+    "checks": 2,
+    "ok": 2,
+    "degraded": 0,
+    "outage": 0,
+    "uptimePercent": 100,
+    "windowStart": "2026-12-25T01:19:19.725Z",
+    "windowEnd": "2026-12-25T01:19:20.096Z",
+    "endpoints": {
+      "main": {
+        "checks": 2,
+        "ok": 2,
+        "degraded": 0,
+        "outage": 0,
+        "uptimePercent": 100
+      },
+      "method": {
+        "checks": 2,
+        "ok": 2,
+        "degraded": 0,
+        "outage": 0,
+        "uptimePercent": 100
+      },
+      "offgrid": {
+        "checks": 2,
+        "ok": 2,
+        "degraded": 0,
+        "outage": 0,
+        "uptimePercent": 100
+      },
+      "novel": {
+        "checks": 2,
+        "ok": 2,
+        "degraded": 0,
+        "outage": 0,
+        "uptimePercent": 100
+      }
+    }
+  }
+}
