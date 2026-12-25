@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-12-25T01:19:20.096Z",
+  "maxChecks": 288,
+  "checks": [
+    {
+      "checkedAt": "2026-12-25T01:19:19.725Z",
+      "overall": "ok",
+      "endpoints": [
+        {
+          "id": "main",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 121
+        },
+        {
+          "id": "method",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 62
+        },
+        {
+          "id": "offgrid",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 79
+        },
+        {
+          "id": "novel",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 64
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-25T01:19:20.096Z",
+      "overall": "ok",
+      "endpoints": [
+        {
+          "id": "main",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 125
+        },
+        {
+          "id": "method",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 82
+        },
+        {
+          "id": "offgrid",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 68
+        },
+        {
+          "id": "novel",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 63
+        }
+      ]
+    }
+  ]
+}
