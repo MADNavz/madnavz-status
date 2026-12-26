@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:14:34.929Z",
+  "updatedAt": "2026-12-26T14:18:32.607Z",
   "maxChecks": 288,
   "checks": [
     {
@@ -269,6 +269,36 @@
           "status": "ok",
           "httpStatus": 200,
           "latencyMs": 264
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-26T14:18:32.607Z",
+      "overall": "ok",
+      "endpoints": [
+        {
+          "id": "main",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 254
+        },
+        {
+          "id": "method",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 184
+        },
+        {
+          "id": "offgrid",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 138
+        },
+        {
+          "id": "novel",
+          "status": "ok",
+          "httpStatus": 200,
+          "latencyMs": 165
         }
       ]
     }
