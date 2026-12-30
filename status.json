@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T10:31:01.770Z",
-  "checkedAt": "2026-12-30T10:31:01.770Z",
+  "generatedAt": "2026-12-30T18:01:59.614Z",
+  "checkedAt": "2026-12-30T18:01:59.614Z",
   "overall": "ok",
   "userAgent": "MADNavz-Status-Monitor/1.0",
   "timeoutMs": 15000,
@@ -15,10 +15,10 @@
       },
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 259,
+      "latencyMs": 155,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-12-30T10:31:01.002Z"
+      "checkedAt": "2026-12-30T18:01:59.191Z"
     },
     {
       "id": "method",
@@ -29,10 +29,10 @@
       },
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 155,
+      "latencyMs": 90,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-12-30T10:31:01.261Z"
+      "checkedAt": "2026-12-30T18:01:59.346Z"
     },
     {
       "id": "offgrid",
@@ -43,10 +43,10 @@
       },
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 154,
+      "latencyMs": 95,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-12-30T10:31:01.416Z"
+      "checkedAt": "2026-12-30T18:01:59.436Z"
     },
     {
       "id": "novel",
@@ -57,45 +57,45 @@
       },
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 199,
+      "latencyMs": 83,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-12-30T10:31:01.571Z"
+      "checkedAt": "2026-12-30T18:01:59.531Z"
     }
   ],
   "uptime": {
-    "checks": 25,
-    "ok": 25,
+    "checks": 26,
+    "ok": 26,
     "degraded": 0,
     "outage": 0,
     "uptimePercent": 100,
     "windowStart": "2026-12-25T01:19:19.725Z",
-    "windowEnd": "2026-12-30T10:31:01.770Z",
+    "windowEnd": "2026-12-30T18:01:59.614Z",
     "endpoints": {
       "main": {
-        "checks": 25,
-        "ok": 25,
+        "checks": 26,
+        "ok": 26,
         "degraded": 0,
         "outage": 0,
         "uptimePercent": 100
       },
       "method": {
-        "checks": 25,
-        "ok": 25,
+        "checks": 26,
+        "ok": 26,
         "degraded": 0,
         "outage": 0,
         "uptimePercent": 100
       },
       "offgrid": {
-        "checks": 25,
-        "ok": 25,
+        "checks": 26,
+        "ok": 26,
         "degraded": 0,
         "outage": 0,
         "uptimePercent": 100
       },
       "novel": {
-        "checks": 25,
-        "ok": 25,
+        "checks": 26,
+        "ok": 26,
         "degraded": 0,
         "outage": 0,
         "uptimePercent": 100
